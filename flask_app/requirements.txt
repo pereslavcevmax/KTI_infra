@@ -1,0 +1,14 @@
+blinker
+click
+Flask
+Flask-SQLAlchemy
+greenlet
+gunicorn
+itsdangerous
+Jinja2
+MarkupSafe
+packaging
+psycopg[binary]
+SQLAlchemy
+typing_extensions
+Werkzeug
